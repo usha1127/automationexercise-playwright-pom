@@ -1,0 +1,10 @@
+{
+   "validUser": {
+    "name": "Usha Test",
+    "email": "usha.playwright.test@example.com"
+  },
+   "signupUser": {
+    "name": "Usha Signup",
+    "email": "usha.playwright.signup@example.com"
+  } 
+}
