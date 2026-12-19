@@ -29,5 +29,7 @@ export class ProductsPage {
     async viewProductByName(productName: string) {
         const productCard = this.page.locator('.product-image-wrapper', { hasText: productName });
         await productCard.getByRole('link', { name: 'View Product' }).click();
+        await this.page.waitForURL('**/product_details/**');
+        await this.page.waitForLoadState('load');
     }
 }
